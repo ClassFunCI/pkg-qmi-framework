@@ -1,0 +1,6 @@
+/src
+/pkg
+/qmi-framework
+*.zst
+*.gz
+*.zip
